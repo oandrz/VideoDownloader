@@ -1,0 +1,25 @@
+{
+  "session": {
+    "session_id": "session_5609fa52",
+    "start_url": "https://file-examples.com/storage/fe88b9e25b65ba0de502fc8/2017/10/file_example_MP4_480_1_5MG.mp4",
+    "link_pattern": ".*",
+    "destination_dir": "anime_downloads",
+    "concurrency": 4,
+    "delay": 1.0,
+    "timeout": 30,
+    "retries": 3,
+    "created_at": "2025-09-13T22:02:29.121083+00:00",
+    "completed_at": "2025-09-13T22:02:29.256387+00:00",
+    "dry_run": true,
+    "format": "json"
+  },
+  "videos": [],
+  "summary": {
+    "total_videos": 0,
+    "successful_downloads": 0,
+    "failed_downloads": 0,
+    "total_file_size_bytes": 0,
+    "total_duration_seconds": 0,
+    "formats": {}
+  }
+}

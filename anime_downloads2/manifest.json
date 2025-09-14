@@ -1,0 +1,25 @@
+{
+  "session": {
+    "session_id": "session_1c78da49",
+    "start_url": "https://animepahe.si/play/a8fe4db8-5ae6-c9cc-8f32-8764ed520e81/dc1951cafe0741369f44e1f7b4f465096be065e1cf53b784b6c53d688dda26b9",
+    "link_pattern": ".*",
+    "destination_dir": "anime_downloads2",
+    "concurrency": 4,
+    "delay": 2.0,
+    "timeout": 30,
+    "retries": 3,
+    "created_at": "2025-09-13T13:40:09.844289+00:00",
+    "completed_at": "2025-09-13T13:40:10.467085+00:00",
+    "dry_run": true,
+    "format": "json"
+  },
+  "videos": [],
+  "summary": {
+    "total_videos": 0,
+    "successful_downloads": 0,
+    "failed_downloads": 0,
+    "total_file_size_bytes": 0,
+    "total_duration_seconds": 0,
+    "formats": {}
+  }
+}
